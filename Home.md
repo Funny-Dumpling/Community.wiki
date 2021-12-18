@@ -7,11 +7,6 @@ Welcome to the Community wiki!
 
 Эти инструкции предоставят вам составляющую на проект, запущенного на вашем локальном компьютере для целей презентации и тестирования.
 
-### Основа и стартовый набор
-
-Для разработки Readme-файла использовалось:
-- [Как написать хороший Readme-файл](https://medium.com/nuances-of-programming/как-написать-хороший-readme-краткий-курс-79aede120702)
-
 ### Установка
 
 Для открытия файла использовать Интернет и приложения для просмотра файловых данных, для просмотра кодовых частей - приложения для написания кода (Sublime, IntelliJ IDEA, Android Studio или др.)
@@ -40,8 +35,8 @@ Welcome to the Community wiki!
   - **Семенов**
 
 ## Трекер задач
-  - **Пшеничкин** - activity
-  - **Семенов** - MainActivity, SecondActivity
+  - **Пшеничкин** - activity_main, activity_second, activity_custom, colors.
+  - **Семенов** - MainActivity, SecondActivity, string, font_certs, font, item.
 
 ## Лицензия
 
