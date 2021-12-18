@@ -40,8 +40,8 @@ Welcome to the Community wiki!
   - **Семенов**
 
 ## Трекер задач
-  - **Пшеничкин** - 
-  - **Семенов** - 
+  - **Пшеничкин** - activity
+  - **Семенов** - MainActivity, SecondActivity
 
 ## Лицензия
 
